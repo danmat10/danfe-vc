@@ -1,15 +1,30 @@
 {
   "@context": [
     "https://www.w3.org/2018/credentials/v1",
-    "https://w3id.org/citizenship/v1",
-    "https://w3id.org/security/bbs/v1"
+    "https://w3id.org/security/bbs/v1",
+    "https://example.org/nfe-vocab/v1"
   ],
-  "type": ["VerifiableCredential", "PermanentResidentCard"],
+  "type": [
+    "VerifiableCredential",
+    "DanfeVC"
+  ],
   "credentialSubject": {
     "@explicit": true,
-    "type": ["PermanentResident", "Person"],
-    "givenName": {},
-    "familyName": {},
-    "gender": {}
+    "chaveAcesso": {},
+    "destinatario": {
+      "@explicit": true,
+      "nome": {},
+      "enderecoCompleto": {}
+    },
+    "produtos": {
+      "@explicit": true,
+      "listaItens": {
+        "@explicit": true,
+        "item": {},
+        "cProd": {},
+        "xProd": {},
+        "qCom": {}
+      }
+    }
   }
 }

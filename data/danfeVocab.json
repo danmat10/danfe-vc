@@ -1,0 +1,35 @@
+{
+    "@context": {
+        "@version": 1.1,
+        "@protected": true,
+        "nfe-vocab": "https://example.org/nfe-vocab/v1#",
+        "schema": "http://schema.org/",
+        "chaveAcesso": "nfe-vocab:chaveAcesso",
+        "destinatario": "nfe-vocab:destinatario",
+        "emitente": "nfe-vocab:emitente",
+        "produtos": "nfe-vocab:produtos",
+        "totais": "nfe-vocab:totais",
+        "nome": "schema:name",
+        "cpf": "nfe-vocab:cpf",
+        "enderecoCompleto": "schema:streetAddress",
+        "cnpj": "nfe-vocab:cnpj",
+        "listaItens": "nfe-vocab:listaItens",
+        "item": "nfe-vocab:item",
+        "cProd": "nfe-vocab:cProd",
+        "xProd": "nfe-vocab:xProd",
+        "qCom": "nfe-vocab:qCom",
+        "vUnCom": "nfe-vocab:vUnCom",
+        "vProd": "nfe-vocab:vProd",
+        "valorTotalNota": "nfe-vocab:valorTotalNota",
+        "valorTotalTributos": "nfe-vocab:valorTotalTributos",
+        "DanfeVC": {
+            "@id": "nfe-vocab:DanfeVC",
+            "@context": {
+                "@version": 1.1,
+                "@protected": true,
+                "id": "@id",
+                "type": "@type"
+            }
+        }
+    }
+}

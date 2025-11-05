@@ -11,6 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@mattrglobal/jsonld-signatures-bbs": "^1.2.0"
+    "@mattrglobal/jsonld-signatures-bbs": "^1.2.0",
+    "xml2js": "^0.6.2"
   }
 }

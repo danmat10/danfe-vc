@@ -6,6 +6,7 @@ import citizenVocab from "../data/citizenVocab.json" with { type: "json" };
 import credentialContext from "../data/credentialsContext.json" with { type: "json" };
 import suiteContext from "../data/suiteContext.json" with { type: "json" };
 import exampleControllerDoc from "../data/controllerDocument.json" with { type: "json" };
+import danfeVocab from "../data/danfeVocab.json" with { type: "json" };
 
 import { getPublicKeyEntry } from "./keyManager.js";
 
@@ -14,13 +15,14 @@ import { getPublicKeyEntry } from "./keyManager.js";
  */
 export async function getDocumentLoader() {
   const keyEntry = await getPublicKeyEntry();
-
+  
   const documents = {
     "did:example:489398593": exampleControllerDoc,
     "https://w3id.org/security/bbs/v1": bbsContext,
     "https://w3id.org/citizenship/v1": citizenVocab,
     "https://www.w3.org/2018/credentials/v1": credentialContext,
     "https://w3id.org/security/suites/jws-2020/v1": suiteContext,
+    "https://example.org/nfe-vocab/v1": danfeVocab,
   };
 
   if (keyEntry && keyEntry.id) {

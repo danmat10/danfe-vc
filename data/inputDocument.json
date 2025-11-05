@@ -1,29 +1,42 @@
 {
-  "@context": [
-    "https://www.w3.org/2018/credentials/v1",
-    "https://w3id.org/citizenship/v1",
-    "https://w3id.org/security/bbs/v1"
-  ],
-  "id": "https://issuer.oidp.uscis.gov/credentials/83627465",
-  "type": ["VerifiableCredential", "PermanentResidentCard"],
-  "issuer": "did:example:489398593",
-  "identifier": "83627465",
-  "name": "Permanent Resident Card",
-  "description": "Government of Example Permanent Resident Card.",
-  "issuanceDate": "2019-12-03T12:19:52Z",
-  "expirationDate": "2029-12-03T12:19:52Z",
-  "credentialSubject": {
-    "id": "did:example:b34ca6cd37bbf23",
-    "type": ["PermanentResident", "Person"],
-    "givenName": "JOHN",
-    "familyName": "SMITH",
-    "gender": "Male",
-    "image": "data:image/png;base64,iVBORw0KGgokJggg==",
-    "residentSince": "2015-01-01",
-    "lprCategory": "C09",
-    "lprNumber": "999-999-999",
-    "commuterClassification": "C1",
-    "birthCountry": "Bahamas",
-    "birthDate": "1958-07-17"
-  }
+    "@context": [
+        "https://www.w3.org/2018/credentials/v1",
+        "https://w3id.org/security/bbs/v1",
+        "https://example.org/nfe-vocab/v1"
+    ],
+    "id": "urn:uuid:1730799986.969116",
+    "type": [
+        "VerifiableCredential",
+        "DanfeVC"
+    ],
+    "issuanceDate": "2025-11-05T18:00:00Z",
+    "credentialSubject": {
+        "id": "urn:cpf:09022766977",
+        "chaveAcesso": "42250509376495000122550020074164281279280946",
+        "destinatario": {
+            "nome": "DANIEL MATTHES",
+            "cpf": "09022766977",
+            "enderecoCompleto": "RUA DOMINGOS FILOMENO, 108, APT 204 - PRAIA COMPRIDA, Sao Jose/SC - CEP: 88103430"
+        },
+        "emitente": {
+            "cnpj": "09376495000122",
+            "nome": "BAZAM E PICHAU INFORMATICA LTDA"
+        },
+        "produtos": {
+            "listaItens": [
+                {
+                    "item": "1",
+                    "cProd": "52329",
+                    "xProd": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza, TLZGD48G3200HC16F01",
+                    "qCom": "1",
+                    "vUnCom": "108.69",
+                    "vProd": "108.69"
+                }
+            ]
+        },
+        "totais": {
+            "valorTotalNota": "134.11",
+            "valorTotalTributos": "37.35"
+        }
+    }
 }
